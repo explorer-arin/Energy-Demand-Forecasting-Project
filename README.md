@@ -76,22 +76,22 @@ The dataset contains historical electricity consumption and solar generation dat
 ## 📈 Data Visualization
 
 ### 1. Load And Solar Generation Over Time 
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/1.load_and_solar_generation_over_time.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/1.load_and_solar_generation_over_time.png" width="100%">
 
 ### 2. Solar Generation Over Time 
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/2.solar_generation_over_time.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/2.solar_generation_over_time.png" width="100%">
 
 ### 3. ACF (Autocorrelation Function) plot and PACF (Partial Autocorrelation Function) plot
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/3.acf_and_pacf_plots.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/3.acf_and_pacf_plots.png" width="100%">
 
 ### 4. Actual vs Predicted Load Values
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/4.actual_vs_predicted_load_values.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/4.actual_vs_predicted_load_values.png" width="100%">
 
 ### 5. ACF (Autocorrelation Function) plot and PACF (Partial Autocorrelation Function) plot
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/5.acf_and_pacf_plots.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/5.acf_and_pacf_plots.png" width="100%">
 
 ### 6. Actual vs Predicted Load Values
-<img src="https://github.com/neuralarin/Energy-Demand-Forecasting-Project/blob/main/images/6.actual_vs_predicted_load_values.png" width="100%">
+<img src="https://github.com/explorer-arin/Energy-Demand-Forecasting-Project/blob/main/images/6.actual_vs_predicted_load_values.png" width="100%">
 
 ---
 
